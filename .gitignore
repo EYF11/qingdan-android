@@ -1,0 +1,11 @@
+keystore/
+*.jks
+*.keystore
+*.p12
+.storepass
+*.apk
+*.idsig
+build/
+dist/
+node_modules/
+.DS_Store
